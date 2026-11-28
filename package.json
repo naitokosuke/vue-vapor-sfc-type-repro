@@ -1,0 +1,20 @@
+{
+  "name": "vue-vapor-sfc-type-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:vue-tsc": "vue-tsc --noEmit -p tsconfig.json",
+    "check:vize": "vize check --tsconfig tsconfig.json",
+    "check:tsrs": "tsrs --runExternalCode --noEmit -p tsconfig.tsrs.json"
+  },
+  "dependencies": {
+    "vue": "3.6.0-rc.17"
+  },
+  "devDependencies": {
+    "tsrs": "7.1.0-beta.tsrs5",
+    "typescript": "^6.0.3",
+    "typescript-native": "npm:typescript@7.1.0-beta",
+    "vize": "0.811.0",
+    "vue-tsc": "^3.3.14"
+  }
+}
